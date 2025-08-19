@@ -1,0 +1,38 @@
+body{
+    background-color: hsl(30, 38%, 92%);
+}
+.div1{
+    display: flex;
+    justify-content: space-around;
+    background-color: peachpuff;
+    margin: 70px;
+}
+.nav1{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.h2{
+    color:  hsl(158, 42%, 18%);
+}
+.p1{
+    text-decoration: line-through;
+}
+.img1{
+    height: 60vh;
+    width: 30%;
+    padding-top: 30px;
+}
+.nav2{
+    display: flex;
+    background-color: hsl(158, 42%, 18%);
+    color: white;
+    margin: 20px;
+    border-radius: 20px;
+    padding-left: 20px;
+}
+.bt1 a{
+    text-decoration: none;
+    color: hsl(158, 42%, 18%);
+    border-radius: 20px;
+}
